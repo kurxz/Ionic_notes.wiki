@@ -22,6 +22,6 @@ code: en-us ❌
 
 ## Pull request
 Make sure to do a `git pull` before then test locally the project with your feature.\
-Write at least one **basic of the basic test**. \
-Note: Im **not asking** a huge and well written test. But new features without tests will be rejected\
+Write at least one **basic of the basic test**. For **translations tests is not required** as long **you follow the translation patterns**. \
+Note: Im **not asking** a huge and well written test. But **new features** without tests will be rejected\
 If you did all the things it will take some time before the merge
